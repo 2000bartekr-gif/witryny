@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Bank — Usługi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav>
+        <img src="https://static.vecteezy.com/system/resources/previews/021/944/628/non_2x/bank-logo-or-icon-design-on-white-background-illustration-vector.jpg" class="logo">
+        <button class="nav-btn" onclick="showSection('start')">Start</button>
+        <button class="nav-btn" onclick="showSection('onas')">O nas</button>
+        <button class="nav-btn" onclick="showSection('kontakt')">Kontakt</button>
+    </nav>
+
+    
+    <section id="start" class="page-section active">
+        <h1>Witajcie</h1>
+
+        <h2>Usługa opis</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.  
+           Krótki opis działania banku lub usług.</p>
+
+        <table>
+            <tr>
+                <th>usługa</th>
+                <th>cena</th>
+                <th>czas realizacji</th>
+            </tr>
+            <tr>
+                <td>Usługa 1</td>
+                <td>50 zł</td>
+                <td>1 dzień</td>
+            </tr>
+            <tr>
+                <td>Usługa 2</td>
+                <td>80 zł</td>
+                <td>2 dni</td>
+            </tr>
+            <tr>
+                <td>Usługa 3</td>
+                <td>100 zł</td>
+                <td>24h</td>
+            </tr>
+        </table>
+    </section>
+
+    
+    <section id="onas" class="page-section">
+        <div class="services">
+
+            <div class="box">
+                <img src="https://ekspert-bankowy.pl/wp-content/uploads/2024/09/Bankowosc-mobilna.jpg">
+                <h3> Usługa 1</h3>
+                <p>Pomoc w bankowości mobilnej, konfiguracja aplikacji i doradztwo.</p>
+            </div>
+
+            <div class="box">
+                <img src="https://static.vecteezy.com/ti/gratis-fotos/p1/15179694-van-succesvolle-mannelijke-bankier-werkt-op-afstand-op-digitale-tablet-heeft-een-vrolijke-uitdrukking-gekleed-in-een-formeel-zwart-pak-heeft-een-vrolijke-blik-op-de-camera-positieve-jonge-man-maakt-online-transacties-foto.JPG">
+                <h3>Usługa 2</h3>
+                <p>Zdalne wsparcie finansowe oraz pomoc w transakcjach online.</p>
+            </div>
+
+            <div class="box">
+                <img src="https://poradynacodzien.pl/wp-content/uploads/2023/09/szybka-pozyczka-online-8.jpg">
+                <h3>Usługa 3</h3>
+                <p>Doradztwo przy szybkim uzyskaniu pożyczek online.</p>
+            </div>
+
+        </div>
+
+        <div class="contact-box">
+            <p>Telefon: 48+ 123 456 789</p>
+            <p>Email: biuro@bank.pl</p>
+        </div>
+    </section>
+
+    
+    <section id="kontakt" class="page-section">
+        <h2>Formularz kontaktowy</h2>
+
+        <label>Do kogo:</label>
+        <select>
+            <option>Usługa 1 </option>
+            <option>Usługa 2</option>
+            <option>Usługa 3</option>
+        </select>
+
+        <label>Wybierz usługę:</label>
+        <select>
+            <option>Usługa 1</option>
+            <option>Usługa 2</option>
+            <option>Usługa 3</option>
+        </select>
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Opis:</label>
+        <textarea></textarea>
+
+        <button class="send-btn">Wyślij</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
